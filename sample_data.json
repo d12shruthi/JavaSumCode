@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "code": "public int add(int a, int b) { return a + b; }",
+    "summary": "Returns the sum of two integers",
+    "lexical_features": {
+      "tokens": ["public", "int", "add", "(", "int", "a", ",", "int", "b", ")", "{", "return", "a", "+", "b", ";", "}"],
+      "token_count": 17,
+      "identifier_count": 3,
+      "keyword_count": 3
+    },
+    "syntactic_features": {
+      "ast_root": "MethodDeclaration",
+      "num_nodes": 12,
+      "num_leaf_nodes": 6,
+      "tree_depth": 4
+    }
+  },
+  {
+    "id": 2,
+    "code": "public boolean isEven(int number) { return number % 2 == 0; }",
+    "summary": "Checks whether a number is even",
+    "lexical_features": {
+      "tokens": ["public", "boolean", "isEven", "(", "int", "number", ")", "{", "return", "number", "%", "2", "==", "0", ";", "}"],
+      "token_count": 16,
+      "identifier_count": 2,
+      "keyword_count": 3
+    },
+    "syntactic_features": {
+      "ast_root": "MethodDeclaration",
+      "num_nodes": 14,
+      "num_leaf_nodes": 7,
+      "tree_depth": 5
+    }
+  }
+]
